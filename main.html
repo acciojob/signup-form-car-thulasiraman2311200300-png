@@ -8,8 +8,46 @@
 
 <body>
 	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+	<form method="post">
+		<lable for ="name" >Name</lable>
+		<input type="text" id="name" name="name"placeholder="Name" required><br><br>
+		
+		<lable for ="email" >Email</lable>
+		<input type="email" id="email" placeholder="Email" required><br><br>
+
+		<lable for ="gender_m" >Male</lable>
+		<input type="radio" id="gender_m"  required>
+
+		<lable for ="gender_f" >Female</lable>
+		<input type="radio" id="gender_f"  required><br><br>
+
+		<lable for="cars">Car Brands</lable>
+		<select id="cars" name="cars" aria-required>
+			<option value="" disabled selected>--Please choose an option--</option>
+			<option value="bmw">BMW</option>
+			<option value="porche">Porche</option>
+			<option value="swift">Swift</option>
+			
+		</select>
+		<br><br>
+
+		<lable for ="age" >Age</lable>
+		<input type="number" id="age" placeholder="Age" required><br><br>
+
+		<lable for ="dob" >DOB</lable>
+		<input type="date" id="dob" required><br><br>
+
+		<lable for ="tel" >Phone Number</lable>
+		<input type="tel" id="tel" placeholder="xxx-xxx-xxxx" ><br><br>
+
+		<lable for ="password" >Password</lable>
+		<input type="password" id="password" placeholder="password" required><br><br>
+
+		<lable for ="tos" > agree to the TOS</lable>
+		<input type="checkbox" id="tos"  required><br><br>
+
+		<button type="submit">Submit</button>
+	</form>
 
 </body>
 
